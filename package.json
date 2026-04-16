@@ -1,7 +1,7 @@
 {
   "name": "telegram-jasteb-bot",
   "version": "1.0.0",
-  "description": "Telegram Bot Jasteb dengan fitur monitoring email spam dan forward ke target.",
+  "description": "Telegram Bot Jasteb tanpa MongoDB dengan penyimpanan lokal JSON.",
   "main": "index.js",
   "type": "commonjs",
   "scripts": {
@@ -12,18 +12,15 @@
     "telegram",
     "bot",
     "telegraf",
-    "mongodb",
     "nodemailer",
     "imap",
-    "email",
-    "jasteb"
+    "json-storage"
   ],
   "author": "Kaaaoffc",
   "license": "MIT",
   "dependencies": {
     "dotenv": "^16.4.5",
     "mailparser": "^3.7.2",
-    "mongoose": "^8.5.1",
     "node-imap": "^0.9.6",
     "nodemailer": "^6.9.14",
     "telegraf": "^4.16.3"
